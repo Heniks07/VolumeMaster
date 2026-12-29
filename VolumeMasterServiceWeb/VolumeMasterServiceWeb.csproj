@@ -9,7 +9,7 @@
     <ItemGroup>
         <PackageReference Include="CoreAudio" Version="1.37.0"/>
         <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="8.0.3"/>
-        <PackageReference Include="Microsoft.AspNetCore.SignalR.Common" Version="8.0.4"/>
+        <PackageReference Include="Microsoft.AspNetCore.SignalR.Common" Version="8.0.32"/>
         <PackageReference Include="Newtonsoft.Json" Version="13.0.3"/>
         <PackageReference Include="Swashbuckle.AspNetCore" Version="6.4.0"/>
     </ItemGroup>
